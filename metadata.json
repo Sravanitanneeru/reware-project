@@ -1,0 +1,6 @@
+{
+  "name": "ReWear Company Intelligence",
+  "description": "Interactive company intelligence and filing audit dashboard for ReWear Sustainable Fashion Private Limited using simulated filing records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
